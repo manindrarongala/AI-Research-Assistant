@@ -1,6 +1,6 @@
 # 🌐 AI Research Assistant (React + FastAPI)
 
-A premium, enterprise-grade AI Research Assistant built with a **React** frontend and **FastAPI** backend. This application leverages **LangChain** and **Llama 3** to perform independent deep-dive research with real-time data integration.
+AI Research Assistant built with a **React** frontend and **FastAPI** backend. This application leverages **LangChain** and **Llama 3** to perform independent deep-dive research with real-time data integration.
 
 ## ✨ Key Features
 
